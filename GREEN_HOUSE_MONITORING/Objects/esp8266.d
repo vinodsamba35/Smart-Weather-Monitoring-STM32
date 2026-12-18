@@ -1,0 +1,9 @@
+.\objects\esp8266.o: sources\ESP8266.c
+.\objects\esp8266.o: .\includes\STM32F401RBT6.h
+.\objects\esp8266.o: .\includes\SYS_TICK_TIMER.h
+.\objects\esp8266.o: .\includes\STM32F401RBT6.h
+.\objects\esp8266.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\esp8266.o: .\includes\USART6.h
+.\objects\esp8266.o: .\includes\ESP8266.h
+.\objects\esp8266.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\esp8266.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h

@@ -1,0 +1,80 @@
+Dependencies for Project 'green_house', Target 'Target 1': (DO NOT MODIFY !)
+F (.\main.c)(0x6AF16C7F)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections -I.\includes-I "C:\Users\Vinodkumar\OneDrive\Desktop\embedde_projects\FINAL PROJECT\green_house - Copy (2)\RTE"-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (.\includes\STM32F401RBT6.h)(0x6AEF5A78)
+I (.\includes\SYS_TICK_TIMER.h)(0x6AEABD55)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x55DB4EA8)
+I (.\includes\I2C.h)(0x6AA2B535)
+I (.\includes\WIFI_CONFIG.h)(0x6AEE28C1)
+I (.\includes\USART6.h)(0x6AEF5EF5)
+I (.\includes\ESP8266.h)(0x6AF0546C)
+I (.\includes\TELEGRAM.h)(0x6AF16C7F)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x55DB4E9E)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x55DB4EA0)
+F (.\includes\GPIO.h)(0x6A8FE1DE)()
+F (.\includes\STM32F401RBT6.h)(0x6AEF5A78)()
+F (.\includes\SYS_TICK_TIMER.h)(0x6AEABD55)()
+F (.\sources\GPIO.c)(0x6A8FE1DB)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections -I.\includes-I "C:\Users\Vinodkumar\OneDrive\Desktop\embedde_projects\FINAL PROJECT\green_house - Copy (2)\RTE"-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\gpio.o --omf_browse .\objects\gpio.crf --depend .\objects\gpio.d)
+I (.\includes\STM32F401RBT6.h)(0x6AEF5A78)
+I (.\includes\GPIO.h)(0x6A8FE1DE)
+F (.\sources\SYS_TICK_TIMER.c)(0x6AEABD55)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections -I.\includes-I "C:\Users\Vinodkumar\OneDrive\Desktop\embedde_projects\FINAL PROJECT\green_house - Copy (2)\RTE"-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\sys_tick_timer.o --omf_browse .\objects\sys_tick_timer.crf --depend .\objects\sys_tick_timer.d)
+I (.\includes\STM32F401RBT6.h)(0x6AEF5A78)
+I (.\includes\SYS_TICK_TIMER.h)(0x6AEABD55)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x55DB4EA8)
+F (.\sources\ADC.c)(0x6AE83775)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections -I.\includes-I "C:\Users\Vinodkumar\OneDrive\Desktop\embedde_projects\FINAL PROJECT\green_house - Copy (2)\RTE"-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\adc.o --omf_browse .\objects\adc.crf --depend .\objects\adc.d)
+I (.\includes\STM32F401RBT6.h)(0x6AEF5A78)
+I (.\includes\ADC.h)(0x6AE83775)
+F (.\sources\LM35.c)(0x6AC28864)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections -I.\includes-I "C:\Users\Vinodkumar\OneDrive\Desktop\embedde_projects\FINAL PROJECT\green_house - Copy (2)\RTE"-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\lm35.o --omf_browse .\objects\lm35.crf --depend .\objects\lm35.d)
+I (.\includes\LM35.h)(0x6AC28864)
+F (.\sources\SOIL_MOISTURE.c)(0x6AE83A69)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections -I.\includes-I "C:\Users\Vinodkumar\OneDrive\Desktop\embedde_projects\FINAL PROJECT\green_house - Copy (2)\RTE"-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\soil_moisture.o --omf_browse .\objects\soil_moisture.crf --depend .\objects\soil_moisture.d)
+I (.\includes\SOIL_MOISTURE.h)(0x6AE83775)
+F (.\sources\DHT11.c)(0x6AEC534C)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections -I.\includes-I "C:\Users\Vinodkumar\OneDrive\Desktop\embedde_projects\FINAL PROJECT\green_house - Copy (2)\RTE"-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\dht11.o --omf_browse .\objects\dht11.crf --depend .\objects\dht11.d)
+I (.\includes\STM32F401RBT6.h)(0x6AEF5A78)
+I (.\includes\DHT11.h)(0x6AE83214)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x55DB4EA8)
+I (.\includes\SYS_TICK_TIMER.h)(0x6AEABD55)
+F (.\includes\ADC.h)(0x6AE83775)()
+F (.\includes\SOIL_MOISTURE.h)(0x6AE83775)()
+F (.\sources\PUMP_CONTROL.c)(0x6AE95952)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections -I.\includes-I "C:\Users\Vinodkumar\OneDrive\Desktop\embedde_projects\FINAL PROJECT\green_house - Copy (2)\RTE"-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\pump_control.o --omf_browse .\objects\pump_control.crf --depend .\objects\pump_control.d)
+I (.\includes\STM32F401RBT6.h)(0x6AEF5A78)
+I (.\includes\PUMP_CONTROL.h)(0x6AE95952)
+F (.\includes\i2c.h)(0x6AA2B535)()
+F (.\Objects\RaayanMini_KM_HAL_I2C_Libraries.lib)(0x6AA2B4E6)()
+F (.\sources\WIFI_CONFIG.c)(0x6AEEB0F3)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections -I.\includes-I "C:\Users\Vinodkumar\OneDrive\Desktop\embedde_projects\FINAL PROJECT\green_house - Copy (2)\RTE"-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\wifi_config.o --omf_browse .\objects\wifi_config.crf --depend .\objects\wifi_config.d)
+I (.\includes\STM32F401RBT6.h)(0x6AEF5A78)
+I (.\includes\I2C.h)(0x6AA2B535)
+I (.\includes\SYS_TICK_TIMER.h)(0x6AEABD55)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x55DB4EA8)
+I (.\includes\WIFI_CONFIG.h)(0x6AEE28C1)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x55DB4EA0)
+F (.\sources\USART6.c)(0x6AEF5A78)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections -I.\includes-I "C:\Users\Vinodkumar\OneDrive\Desktop\embedde_projects\FINAL PROJECT\green_house - Copy (2)\RTE"-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\usart6.o --omf_browse .\objects\usart6.crf --depend .\objects\usart6.d)
+I (.\includes\STM32F401RBT6.h)(0x6AEF5A78)
+I (.\includes\USART6.h)(0x6AEF5EF5)
+F (.\sources\ESP8266.c)(0x6AF15963)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections -I.\includes-I "C:\Users\Vinodkumar\OneDrive\Desktop\embedde_projects\FINAL PROJECT\green_house - Copy (2)\RTE"-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\esp8266.o --omf_browse .\objects\esp8266.crf --depend .\objects\esp8266.d)
+I (.\includes\STM32F401RBT6.h)(0x6AEF5A78)
+I (.\includes\SYS_TICK_TIMER.h)(0x6AEABD55)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x55DB4EA8)
+I (.\includes\USART6.h)(0x6AEF5EF5)
+I (.\includes\ESP8266.h)(0x6AF0546C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x55DB4E9E)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x55DB4EA0)
+F (.\sources\Telegram.c)(0x6AF16C7F)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections -I.\includes-I "C:\Users\Vinodkumar\OneDrive\Desktop\embedde_projects\FINAL PROJECT\green_house - Copy (2)\RTE"-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\telegram.o --omf_browse .\objects\telegram.crf --depend .\objects\telegram.d)
+I (.\includes\STM32F401RBT6.h)(0x6AEF5A78)
+I (.\includes\SYS_TICK_TIMER.h)(0x6AEABD55)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x55DB4EA8)
+I (.\includes\USART6.h)(0x6AEF5EF5)
+I (.\includes\ESP8266.h)(0x6AF0546C)
+I (.\includes\TELEGRAM.h)(0x6AF16C7F)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x55DB4E9E)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x55DB4EA0)
+I (C:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x55DB4EA0)
+F (RTE\Device\STM32F401RBTx\startup_stm32f401xc.s)(0x63746D12)(--cpu Cortex-M4.fp --pd "__EVAL SETA 1" -g --apcs=interwork -I "C:\Users\Vinodkumar\OneDrive\Desktop\embedde_projects\FINAL PROJECT\green_house - Copy (2)\RTE"-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include--pd "__UVISION_VERSION SETA 517" --pd "_RTE_ SETA 1" --pd "STM32F401xC SETA 1"--list .\listings\startup_stm32f401xc.lst --xref -o .\objects\startup_stm32f401xc.o --depend .\objects\startup_stm32f401xc.d)
+F (RTE\Device\STM32F401RBTx\system_stm32f4xx.c)(0x63746D12)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork --split_sections -I.\includes-I "C:\Users\Vinodkumar\OneDrive\Desktop\embedde_projects\FINAL PROJECT\green_house - Copy (2)\RTE"-I C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include-I C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="517" -D_RTE_ -DSTM32F401xC-o .\objects\system_stm32f4xx.o --omf_browse .\objects\system_stm32f4xx.crf --depend .\objects\system_stm32f4xx.d)
+I (C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f4xx.h)(0x63746D12)
+I (C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f401xc.h)(0x63746D12)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cm4.h)(0x5625DA34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x55DB4EA8)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cmInstr.h)(0x5625C678)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\cmsis_armcc.h)(0x5625C678)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cmFunc.h)(0x5625C678)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include\core_cmSimd.h)(0x5625C678)
+I (C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include\system_stm32f4xx.h)(0x63746D12)

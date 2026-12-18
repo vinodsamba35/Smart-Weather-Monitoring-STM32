@@ -1,0 +1,11 @@
+.\objects\telegram.o: sources\Telegram.c
+.\objects\telegram.o: .\includes\STM32F401RBT6.h
+.\objects\telegram.o: .\includes\SYS_TICK_TIMER.h
+.\objects\telegram.o: .\includes\STM32F401RBT6.h
+.\objects\telegram.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\telegram.o: .\includes\USART6.h
+.\objects\telegram.o: .\includes\ESP8266.h
+.\objects\telegram.o: .\includes\TELEGRAM.h
+.\objects\telegram.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\telegram.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\objects\telegram.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h

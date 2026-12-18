@@ -1,0 +1,9 @@
+--create .\Objects\green_house.lib
+.\objects\main.o
+.\objects\gpio.o
+.\objects\sys_tick_timer.o
+.\objects\adc.o
+.\objects\lm35.o
+.\objects\soil_moisture.o
+.\objects\dht11.o
+.\objects\pump_control.o

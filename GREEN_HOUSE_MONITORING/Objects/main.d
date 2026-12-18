@@ -1,0 +1,12 @@
+.\objects\main.o: main.c
+.\objects\main.o: .\includes\STM32F401RBT6.h
+.\objects\main.o: .\includes\SYS_TICK_TIMER.h
+.\objects\main.o: .\includes\STM32F401RBT6.h
+.\objects\main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\main.o: .\includes\I2C.h
+.\objects\main.o: .\includes\WIFI_CONFIG.h
+.\objects\main.o: .\includes\USART6.h
+.\objects\main.o: .\includes\ESP8266.h
+.\objects\main.o: .\includes\TELEGRAM.h
+.\objects\main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
