@@ -22,8 +22,8 @@
  
 /* Telegram configuration */
 
-#define TELEGRAM_BOT_TOKEN  "9276670769:AAFfTXS5XW37vzULBLx8aSA1VGUE0TvTTQs"
-#define TELEGRAM_CHAT_ID    "1669367100"
+#define TELEGRAM_BOT_TOKEN  "paste your token number"
+#define TELEGRAM_CHAT_ID    "paste your chat id"
 
 #define AUTHORIZED_CHAT_ID  1669367100UL
 
